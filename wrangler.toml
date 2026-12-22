@@ -2,7 +2,7 @@ name = "panseek-bx9y-com-cn"
 main = ".output/server/index.mjs"
 compatibility_date = "2025-07-15"
 compatibility_flags = ["nodejs_compat"]
-account_id = "4b89ec13f36690f7c40ac23ec3b41040"
+account_id = "6e20b79db72a7f1b497164de44df7616"
 
 workers_dev = true
 
