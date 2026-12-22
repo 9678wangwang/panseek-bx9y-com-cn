@@ -10,8 +10,4 @@ workers_dev = true
 directory = ".output/public"
 binding = "ASSETS"
 
-[[routes]]
-pattern = "panseek.bx9y.com.cn/*"
-zone_id = "66ac24ea7c2dd3f072a9c07a4e683c7d"
-
 
